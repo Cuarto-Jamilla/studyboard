@@ -55,3 +55,8 @@ export function getGroups(): Group[] {
 export function getGroupById(id: string): Group | undefined {
   return groups.find((group) => group.id === id);
 }
+
+export function getTasksByGroupId(id: string): Task[] {
+  const group = groups.find((group) => group.id === id);
+  return group?.tasks ?? [];
+}

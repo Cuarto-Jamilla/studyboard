@@ -25,8 +25,8 @@ export default function Navbar() {
                                 href={link.href}
                                 className={
                                     isActive
-                                    ? "text-green-600"
-                                    : "text-gray-600"
+                                    ? "text-red-700"
+                                    : "text-black"
                                 }
                             >
                                 {link.label}
