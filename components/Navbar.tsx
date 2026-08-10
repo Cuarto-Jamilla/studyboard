@@ -5,9 +5,7 @@ import { usePathname } from "next/navigation";
 
 const links = [
     {href:"/", label: "Home"},
-    {href:"/dior", label: "Dior"},
-    {href:"/dolls", label: "Dolls"},
-    {href:"/exit", label: "Exit"},
+    {href:"/groups", label: "Groups"},
 ];
 
 export default function Navbar() {
@@ -26,7 +24,7 @@ export default function Navbar() {
                                 className={
                                     isActive
                                     ? "text-red-700"
-                                    : "text-black"
+                                    : "text-red-700"
                                 }
                             >
                                 {link.label}

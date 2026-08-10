@@ -14,7 +14,7 @@ export default function TaskItem({ task }: { task: Task }) {
                 onChange={() => setDone(!done)}
                 className="h-4 w-4"
         />
-        <span className={done ? "line-through text-gray-400" : ""}>
+        <span className={done ? "line-through text-black" : ""}>
             {task.title}
         </span>
         </li>
